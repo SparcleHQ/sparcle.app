@@ -12,25 +12,25 @@ Two products, one architecture:
 
 | Product | What it is | Deployment |
 |---|---|---|
-| **Bolt** | Extensible, governed agentic platform for users, admins, and organizations | Self-hosted: Docker Compose, Kubernetes, on-prem, VPC, or air-gapped |
+| **Boltex by Sparcle** | Extensible, governed agentic platform for users, admins, and organizations (formerly Bolt) | Self-hosted: Docker Compose, Kubernetes, on-prem, VPC, or air-gapped |
 | **Aeira** | ACL-aware enterprise search and answer engine (the sovereign data plane) | Self-hosted: AWS, Azure, GCP, on-prem, or air-gapped |
 
 Sparcle does not host your data. Every tier of both products is self-hosted.
 
 ## See it in 90 seconds
 
-[![Bolt and Aeira in 90 seconds. Click to watch.](https://sparcle.app/images/enterprise-film-poster.jpg)](https://sparcle.app/#video=film)
+[![Boltex and Aeira in 90 seconds. Click to watch.](https://sparcle.app/images/enterprise-film-poster.jpg)](https://sparcle.app/#video=film)
 
-*Bolt and Aeira in 90 seconds. The image opens the video on sparcle.app. More demos, the
+*Boltex and Aeira in 90 seconds. The image opens the video on sparcle.app. More demos, the
 product pages and downloads are on [sparcle.app](https://sparcle.app/).*
 
 ---
 
-## Bolt
+## Boltex by Sparcle
 
-*Extensible and governed agentic platform. The agent your security team will actually let you ship.*
+*Extensible and governed agentic platform (formerly Bolt). The agent your security team will actually let you ship.*
 
-Bolt unifies work across email, calendar, tasks, docs, tickets, and code. It is agentic when a
+Boltex by Sparcle unifies work across email, calendar, tasks, docs, tickets, and code. It is agentic when a
 task needs judgment and instant, deterministic, and token-free when it does not. Users build
 their own Apps and bring anything to the launcher; admins provision and govern org-wide
 capabilities through one MCP-native manifest; the organization keeps all of it inside its own
@@ -42,7 +42,7 @@ perimeter, identity-bound and audited.
   your own fine-tuned model, hot-swappable on your own keys. Recognition, decoding, lookups,
   and authorized tool calls run deterministically with zero LLM tokens.
 - **Masked at the model boundary.** Detected identifiers are tokenized before a prompt leaves
-  your boundary. Point Bolt at a self-hosted model and the rest stays inside it.
+  your boundary. Point Boltex at a self-hosted model and the rest stays inside it.
 - **Governed extensibility.** Integrations, launcher recognition, and what agents may call are
   one MCP-native YAML manifest. Admin Apps win conflicts, entitlements are enforced
   server-side, calls are audited, and Apps never run arbitrary code.
@@ -52,12 +52,12 @@ perimeter, identity-bound and audited.
   email, calendar, tasks, and messages and names the single most important thing to do now,
   with a human-readable reason.
 
-**Tiers.** Bolt Authorize $30/seat/month (10-seat minimum) · Bolt Backbone $60/seat/month
-(25-seat minimum) · Bolt Certify $90/seat/month (50-seat minimum). Annual contracts; all three
+**Tiers.** Boltex Authorize $30/seat/month (10-seat minimum) · Boltex Backbone $60/seat/month
+(25-seat minimum) · Boltex Certify $90/seat/month (50-seat minimum). Annual contracts; all three
 are self-hosted and expose the same platform, so you choose by capability, not by who operates
-it. Individuals below the seat minimums can download Bolt free and run it on their own API key.
+it. Individuals below the seat minimums can download Boltex free and run it on their own API key.
 
-Details: [sparcle.app/products.html](https://sparcle.app/products.html) ·
+Details: [sparcle.app/boltex](https://sparcle.app/boltex/) ·
 [pricing](https://sparcle.app/pricing) · [download](https://sparcle.app/download)
 
 ## Aeira
@@ -77,11 +77,11 @@ filtered to the caller's identity, cited to their source, reproducible, and prov
 - **Stable API across tiers.** Applications written against Catalog scale to Federated without
   integration rewrites.
 
-**Tiers.** Catalog (free with every Bolt plan) → Dynamic $999/month (to 10K records) →
+**Tiers.** Catalog (free with every Boltex plan) → Dynamic $999/month (to 10K records) →
 Enhanced $4,999/month (to 100K records) → Federated, custom annual contracts (air-gap,
 multi-region, dedicated cluster isolation). Customers run their own compute and storage.
 
-Details: [sparcle.app/products/aeira.html](https://sparcle.app/products/aeira.html)
+Details: [sparcle.app/aeira](https://sparcle.app/aeira/)
 
 ---
 
@@ -110,12 +110,12 @@ under NDA during pilot evaluation.
 
 ## About this repository
 
-This repository publishes Bolt. Every installer, the CLI binaries, the checksum manifest and
+This repository publishes Boltex by Sparcle (formerly Bolt). Every installer, the CLI binaries, the checksum manifest and
 its signature are released here, and the installers people run point at exactly these URLs.
 
 It is deliberately public and will stay that way. A private repository does not serve release
 assets to an anonymous download: the URL returns 404 without a token, which would break
-`curl | sh`, Homebrew, winget, and the update check compiled into every copy of Bolt already
+`curl | sh`, Homebrew, winget, and the update check compiled into every copy of Boltex already
 installed. The website source moved to a private repository; the artifacts stay here, because
 artifacts are what a download needs to be public.
 
@@ -148,7 +148,7 @@ SmartScreen: [sparcle.app/trust/verify-download](https://sparcle.app/trust/verif
 ## Report a bug
 
 Found something broken? [Open an issue](https://github.com/SparcleHQ/sparcle.app/issues/new/choose).
-Bug reports and feature requests for Bolt and Aeira are tracked here, in public.
+Bug reports and feature requests for Boltex and Aeira are tracked here, in public.
 
 **Security vulnerabilities do not go in an issue.** Email <security@sparcle.app>; the policy,
 including our response commitments and safe harbor for good-faith research, is at

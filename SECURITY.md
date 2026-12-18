@@ -45,7 +45,7 @@ after the fix ships and customers have had a reasonable upgrade window.
 
 ## Supported versions
 
-Bolt and Aeira are distributed as on-device and customer-deployed software.
+Boltex and Aeira are distributed as on-device and customer-deployed software.
 Security fixes are issued against the **latest released version**. If you are
 running an older release, the remedy is to upgrade; we do not backport fixes to
 superseded versions.

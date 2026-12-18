@@ -103,7 +103,7 @@ under NDA during pilot evaluation.
 
 ## Contact
 
-- Sales, security, and pilots: **bolt@sparcle.app**
+- Sales and pilots: **bolt@sparcle.app** (security issues: **security@sparcle.app**)
 - Vulnerability disclosure: [sparcle.app/trust/vulnerability-disclosure](https://sparcle.app/trust/vulnerability-disclosure)
 
 ---

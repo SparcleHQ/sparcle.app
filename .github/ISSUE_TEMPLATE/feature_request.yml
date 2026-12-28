@@ -1,5 +1,5 @@
 name: Feature request
-description: Something Bolt or Aeira should do and does not.
+description: Something Boltex or Aeira should do and does not.
 labels: ["enhancement"]
 body:
   - type: textarea

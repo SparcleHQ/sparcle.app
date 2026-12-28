@@ -1,9 +1,9 @@
-# gitleaks configuration — Bolt repos
+# gitleaks configuration - Boltex repos
 #
 # Two things make a naive scan useless here, and both are properties of what this
 # product IS rather than sloppiness:
 #
-#   1. Bolt's whole job is DETECTING secrets and PII. The detector test suites are
+#   1. Boltex's whole job is DETECTING secrets and PII. The detector test suites are
 #      corpora of realistic-looking API keys, tokens and private keys — they must
 #      look real or the detectors aren't tested. Every one of them trips a scanner.
 #   2. Build outputs (target/, node_modules/, dist/, .app bundles) embed the

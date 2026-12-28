@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in Bolt or Aeira does not work the way it should.
+description: Something in Boltex or Aeira does not work the way it should.
 labels: ["bug"]
 body:
   - type: markdown
@@ -16,8 +16,8 @@ body:
     attributes:
       label: Product
       options:
-        - Bolt (desktop app)
-        - Bolt (self-hosted server)
+        - Boltex (desktop app)
+        - Boltex (self-hosted server)
         - Aeira
         - Installer / download / update
         - Website or docs
@@ -28,8 +28,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: Bolt shows this in Settings → About. If you cannot open the app, say which installer you ran.
-      placeholder: "0.1.160"
+      description: Boltex shows this in Settings -> About. If you cannot open the app, say which installer you ran.
+      placeholder: "1.0.12"
     validations:
       required: true
   - type: input
@@ -61,7 +61,7 @@ body:
     attributes:
       label: Diagnostics
       description: |
-        If Bolt failed to start, the loading screen has a **Copy details** button — paste that
+        If Boltex failed to start, the loading screen has a **Copy details** button. Paste that
         block here. It carries version, edition, OS, architecture, the port, and the tail of
         each log, which is usually enough for us to find the cause without asking you anything.
 

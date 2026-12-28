@@ -12,8 +12,8 @@ Two products, one architecture:
 
 | Product | What it is | Deployment |
 |---|---|---|
-| **Boltex by Sparcle** | Extensible, governed agentic platform for users, admins, and organizations (formerly Bolt) | Self-hosted: Docker Compose, Kubernetes, on-prem, VPC, or air-gapped |
-| **Aeira** | ACL-aware enterprise search and answer engine (the sovereign data plane) | Self-hosted: AWS, Azure, GCP, on-prem, or air-gapped |
+| **Boltex by Sparcle** | Governed desktop workspace, Agent Gateway, and extensible agentic platform (formerly Bolt) | Free local desktop, or self-hosted: Docker Compose, Kubernetes, on-prem, or VPC |
+| **Aeira** | ACL-aware enterprise search and answer engine (the sovereign data plane) | Self-hosted: AWS, Azure, GCP, on-prem, or restricted-network (scoped in review) |
 
 Sparcle does not host your data. Every tier of both products is self-hosted.
 
@@ -36,8 +36,9 @@ their own Apps and bring anything to the launcher; admins provision and govern o
 capabilities through one MCP-native manifest; the organization keeps all of it inside its own
 perimeter, identity-bound and audited.
 
-- **Inside your perimeter, day one.** Self-host on AWS, Azure, GCP, on-prem, or fully
-  air-gapped. Identity integrates with SAML, OIDC, JWT, and your existing IdP.
+- **Inside your perimeter, day one.** Run the free desktop build locally with no server, or
+  self-host for teams on AWS, Azure, GCP, or on-prem (restricted-network deployments are scoped
+  in a deployment review). Identity integrates with SAML, OIDC, JWT, and your existing IdP.
 - **BYO LLM, no token markup.** OpenAI, Anthropic, Bedrock, Vertex, Ollama, NVIDIA NIM, or
   your own fine-tuned model, hot-swappable on your own keys. Recognition, decoding, lookups,
   and authorized tool calls run deterministically with zero LLM tokens.
@@ -60,6 +61,32 @@ it. Individuals below the seat minimums can download Boltex free and run it on t
 Details: [sparcle.app/boltex](https://sparcle.app/boltex/) ·
 [pricing](https://sparcle.app/pricing) · [download](https://sparcle.app/download)
 
+## Why developers and security teams standardize on one workspace
+
+- **Reclaim RAM and CPU for your agents and builds.** Coding agents, containers, compilers, IDEs,
+  and local models already compete for laptop memory and CPU. Stacking separate Electron apps,
+  menu-bar daemons, clipboard managers, snippet expanders, screenshot/OCR tools, notes apps,
+  JSON/JWT/regex/diff utilities, vault helpers, and browser extensions burns memory and background
+  cycles before an agent starts a single task. Boltex consolidates 2+ dozen everyday tools into one
+  native local-first desktop app with 80+ instant offline deterministic utilities (no LLM calls, no
+  extra Electron sprawl), keeping more RAM and CPU headroom free for coding agents and local work.
+- **Replace 2+ dozen apps in one shot, curbing Shadow AI and Shadow IT.** Every scattered utility,
+  personal browser extension, and ad-hoc web decoder on a developer machine is an ungoverned data
+  path. Folding them into one governed surface shrinks vendor and extension sprawl at once:
+  everyday decode, format, validate, and redact work stays offline on-device (removing the habit
+  of pasting secrets into public chatbots), while browser AI sites (macOS and Windows) and
+  coding-agent CLIs in Boltex Enterprise (Claude Code, Gemini CLI on API-key and Google sign-in,
+  and Codex, buffered and streaming) pass through pre-model PII and secret masking and, in
+  organization deployments, a tamper-evident audit trail.
+- **Cut multi-vendor license and token spend.** Replace stacked per-seat bills across enterprise
+  browsers, AI gateways, enterprise search, and dozens of point tools with one self-hosted
+  deployment (starting at $30/seat/month with Aeira Catalog included), bring-your-own LLM with
+  zero token markup, and offline deterministic execution that resolves routine developer tasks with
+  zero model calls.
+- **Governed execution at the endpoint, not another chatbot.** Pair Boltex's local boundary
+  (Agent Gateway, governed browser, vault fill, and local recall) with Aeira's ACL-aware retrieval
+  so one policy and evidence trail follows both humans and agents.
+
 ## Aeira
 
 *The sovereign answer engine. Defensible answers your CISO will actually approve.*
@@ -72,14 +99,14 @@ filtered to the caller's identity, cited to their source, reproducible, and prov
   never sees what the user cannot.
 - **Provable erasure.** Cryptographic erasure rather than row deletion, designed to support
   GDPR Right to be Forgotten and HIPAA restriction obligations with auditor-acceptable proof.
-- **Air-gap ready.** Indexing, search, embedding, and retrieval run inside your perimeter.
+- **Inside your perimeter.** Indexing, search, embedding, and retrieval run inside your perimeter.
   Aeira makes no outbound model calls; generation, when you want it, runs on your own model.
 - **Stable API across tiers.** Applications written against Catalog scale to Federated without
   integration rewrites.
 
 **Tiers.** Catalog (free with every Boltex plan) → Dynamic $999/month (to 10K records) →
-Enhanced $4,999/month (to 100K records) → Federated, custom annual contracts (air-gap,
-multi-region, dedicated cluster isolation). Customers run their own compute and storage.
+Enhanced $4,999/month (to 100K records) → Federated, custom annual contracts (restricted-network
+scoped in review, multi-region, dedicated cluster isolation). Customers run their own compute and storage.
 
 Details: [sparcle.app/aeira](https://sparcle.app/aeira/)
 
@@ -155,5 +182,5 @@ including our response commitments and safe harbor for good-faith research, is a
 [sparcle.app/trust/vulnerability-disclosure](https://sparcle.app/trust/vulnerability-disclosure/).
 See [SECURITY.md](SECURITY.md).
 
-Anything specific to your own deployment — self-hosting, licensing, procurement — goes to
+Anything specific to your own deployment (self-hosting, licensing, procurement) goes to
 <bolt@sparcle.app> rather than a public issue.

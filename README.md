@@ -12,7 +12,7 @@ Two products, one architecture:
 
 | Product | What it is | Deployment |
 |---|---|---|
-| **Boltex by Sparcle** | Governed desktop workspace, Agent Gateway, and extensible agentic platform (formerly Bolt) | Free local desktop, or self-hosted: Docker Compose, Kubernetes, on-prem, or VPC |
+| **Boltex by Sparcle** | Governed local-first workspace across macOS, Windows, Linux, iOS, Android, Chromebooks, browser extensions, CLI, MCP, Agent Gateway, and Skills (formerly Bolt) | Free local desktop (invite-only Mobile Early Access via TestFlight &amp; Google Play internal track), or self-hosted: Docker Compose, Kubernetes, on-prem, or VPC |
 | **Aeira** | ACL-aware enterprise search and answer engine (the sovereign data plane) | Self-hosted: AWS, Azure, GCP, on-prem, or restricted-network (scoped in review) |
 
 Sparcle does not host your data. Every tier of both products is self-hosted.
@@ -28,17 +28,12 @@ product pages and downloads are on [sparcle.app](https://sparcle.app/).*
 
 ## Boltex by Sparcle
 
-*Extensible and governed agentic platform (formerly Bolt). The agent your security team will actually let you ship.*
+*Extensible and governed agentic workspace across desktop, mobile, browser extensions, CLI, MCP, and Skills (formerly Bolt). The agent your security team will actually let you ship.*
 
-Boltex by Sparcle unifies work across email, calendar, tasks, docs, tickets, and code. It is agentic when a
-task needs judgment and instant, deterministic, and token-free when it does not. Users build
-their own Apps and bring anything to the launcher; admins provision and govern org-wide
-capabilities through one MCP-native manifest; the organization keeps all of it inside its own
-perimeter, identity-bound and audited.
+Boltex by Sparcle unifies work across email, calendar, tasks, docs, tickets, and code on **macOS, Windows, Linux, iOS, Android, and Chromebooks** (invite-only Mobile Early Access via Apple TestFlight and Google Play internal track), plus **Chrome and Firefox browser extensions** (Safari coming soon), **`bolt-cli`**, **`bolt-mcp`**, the **Agent Gateway**, and **`.boltpack` Apps &amp; Skills**. It is agentic when a task needs judgment and instant, deterministic, and token-free when it does not. Users build their own Apps and bring anything to the launcher; admins provision and govern org-wide capabilities through one MCP-native manifest; the organization keeps all of it inside its own perimeter, identity-bound and audited.
 
-- **Inside your perimeter, day one.** Run the free desktop build locally with no server, or
-  self-host for teams on AWS, Azure, GCP, or on-prem (restricted-network deployments are scoped
-  in a deployment review). Identity integrates with SAML, OIDC, JWT, and your existing IdP.
+- **Every surface, same local-first posture.** Native desktop apps for macOS, Windows, and Linux; Boltex Mobile for iOS, Android, and Chromebooks (Early Access via TestFlight and Google Play, offline-first with E2EE sync through your own Google Drive or OneDrive and direct LAN pairing); governed browser extensions for Chrome and Firefox (Safari coming soon); plus `bolt-cli` and `bolt-mcp` for terminals and coding agents. The built-in governed browser ships on macOS and Windows today; the built-in browser and browser extension are not yet available on Linux.
+- **Inside your perimeter, day one.** Run the free desktop build locally with no server, or self-host for teams on AWS, Azure, GCP, or on-prem (restricted-network deployments are scoped in a deployment review). Identity integrates with SAML, OIDC, JWT, and your existing IdP.
 - **BYO LLM, no token markup.** OpenAI, Anthropic, Bedrock, Vertex, Ollama, NVIDIA NIM, or
   your own fine-tuned model, hot-swappable on your own keys. Recognition, decoding, lookups,
   and authorized tool calls run deterministically with zero LLM tokens.
@@ -53,13 +48,13 @@ perimeter, identity-bound and audited.
   email, calendar, tasks, and messages and names the single most important thing to do now,
   with a human-readable reason.
 
-**Tiers.** Boltex Authorize $30/seat/month (10-seat minimum) · Boltex Backbone $60/seat/month
-(25-seat minimum) · Boltex Certify $90/seat/month (50-seat minimum). Annual contracts; all three
-are self-hosted and expose the same platform, so you choose by capability, not by who operates
-it. Individuals below the seat minimums can download Boltex free and run it on their own API key.
+**Pricing (effective January 1, 2027).** Free forever (`$0`) for individuals (Desktop + Mobile, no account required). Self-hosted Enterprise starts at **$5.99/seat/month** per governed pillar or **$9.99/seat/month** for two-pillar pairs (Browser + Vault or AI + Agents, 10-seat minimum). Complete suites (all 5 pillars): **Boltex Authorize $24.99/seat/month** (10-seat min), **Boltex Backbone $49/seat/month** (25-seat min), **Boltex Certify Custom** (50-seat min). Annual billing; Launcher, Community `.boltpack` Apps, and Boltex Mobile are included free with every paid plan, with zero token markup (BYO-LLM).
 
 Details: [sparcle.app/boltex](https://sparcle.app/boltex/) ·
-[pricing](https://sparcle.app/pricing) · [download](https://sparcle.app/download)
+[mobile](https://sparcle.app/mobile/) ·
+[compare](https://sparcle.app/compare/) ·
+[pricing](https://sparcle.app/pricing/) ·
+[download](https://sparcle.app/download/)
 
 ## Why developers and security teams standardize on one workspace
 
@@ -80,7 +75,8 @@ Details: [sparcle.app/boltex](https://sparcle.app/boltex/) ·
   organization deployments, a tamper-evident audit trail.
 - **Cut multi-vendor license and token spend.** Replace stacked per-seat bills across enterprise
   browsers, AI gateways, enterprise search, and dozens of point tools with one self-hosted
-  deployment (starting at $30/seat/month with Aeira Catalog included), bring-your-own LLM with
+  deployment (starting at $5.99/seat/month per pillar, $9.99 pairs, or $24.99 Authorize with Aeira
+  Catalog, Launcher, Community `.boltpack` Apps, and Mobile included free), bring-your-own LLM with
   zero token markup, and offline deterministic execution that resolves routine developer tasks with
   zero model calls.
 - **Governed execution at the endpoint, not another chatbot.** Pair Boltex's local boundary
